@@ -1,3 +1,10 @@
 Group 1 Petri Nets (Visualization)
 
-![this is a test](https://i.vimeocdn.com/portrait/58832_300x300)
+
+
+PICTURES:
+![Petri Nets](https://i.imgur.com/NBTE021.jpg)
+
+![Needs](https://i.imgur.com/JXxWAjZ.jpg)
+
+![Hash Map](https://i.imgur.com/ZjhPtxS.jpg)
